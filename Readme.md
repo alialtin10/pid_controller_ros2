@@ -13,8 +13,9 @@ It allows the user to send a goal position (`x`, `y`, `theta`) and moves the rob
 
 ## Demo / Video
 
-![Robot PID Control Demo](/video/a.mp4)  
-*Replace the above path with your demo video or GIF file.*
+[![Robot PID Control Demo](https://img.youtube.com/vi/Pda97KnRFqM/0.jpg)](https://youtu.be/Pda97KnRFqM)
+
+Watch on YouTube: https://youtu.be/Pda97KnRFqM
 
 This video demonstrates the robot moving to a target pose using the PID controller and reporting success once the goal is reached.
 
